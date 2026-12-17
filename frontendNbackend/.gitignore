@@ -1,1 +1,8 @@
 firebase.js
+
+# Vite build output
+build/
+
+# Local environment files
+.env
+.env.local
