@@ -102,7 +102,7 @@ MyWork+Sham/
 
 **Option B: If cloning from repository**
 ```bash
-git clone <repository-url>
+git clone https://github.com/Shambhavi500/KrishiSetu.git
 cd KrishiSetu
 ```
 
