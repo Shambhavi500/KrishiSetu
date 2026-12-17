@@ -43,6 +43,49 @@ Visit the live application: **[https://sih-agro-chain.web.app](https://sih-agro-
 2. **Dashboard**: Access role-specific features.
 3. **Register/Scan**: Farmers register crops; Consumers scan QR codes to view the journey.
 
+## Local Development
+
+### Frontend
+
+```bash
+cd frontendNbackend
+cp .env.example .env.local   # set the deployed contract address
+npm install
+npm run dev
+```
+
+### Smart Contracts (Hardhat)
+
+```bash
+cd Blockchain/seed-to-shelf-flow-main/smart-contracts
+npm install
+npx hardhat node             # start a local chain in one terminal
+npm run deploy:local         # deploy KrishiSetu.sol in another terminal
+```
+
+Copy the printed contract address into `frontendNbackend/.env.local` as `VITE_KRISHISETU_CONTRACT_ADDRESS`.
+
+### Deploying
+
+```bash
+cd frontendNbackend
+npm run build
+firebase deploy
+```
+
+## Project Structure
+
+```
+KrishiSetu/
+├── frontendNbackend/        # React + Vite app (Firebase Auth, Firestore, Hosting)
+├── Blockchain/
+│   └── seed-to-shelf-flow-main/smart-contracts/   # Solidity contract + Hardhat scripts
+├── docs/
+│   ├── guides/              # How to run, use and troubleshoot the project
+│   └── technical/           # Architecture, blockchain, Firebase and security notes
+└── DOCUMENTATION.md         # Full project documentation
+```
+
 ## Technology Stack
 
 | Component | Tech |
@@ -65,7 +108,7 @@ Visit the live application: **[https://sih-agro-chain.web.app](https://sih-agro-
 ---
 
 <div align="center">
-  <p><i>Building the future of distinct agricultural supply chains.</i></p>
+  <p><i>Building the future of transparent agricultural supply chains.</i></p>
   <p>
     <a href="./DOCUMENTATION.md">Read the Full Documentation</a>
   </p>
