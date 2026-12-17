@@ -24,8 +24,8 @@ Track agricultural produce through the complete supply chain (Farmer → Distrib
 
 ```bash
 # Clone the repository
-git clone <your-repository-url>
-cd agrichain-smart-contracts
+git clone https://github.com/Shambhavi500/KrishiSetu.git
+cd KrishiSetu/Blockchain/seed-to-shelf-flow-main/smart-contracts
 
 # Install dependencies
 npm install
