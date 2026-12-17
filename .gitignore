@@ -86,3 +86,6 @@ Blockchain/**/cache/
 # Local env files
 .env.local
 .env.*.local
+
+# Hardhat compile output
+artifacts/
